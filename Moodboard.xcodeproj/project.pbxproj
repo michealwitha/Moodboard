@@ -1,0 +1,692 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08399DD22E8E6EFF5F203100 /* MoodInterpreter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B382C38296D318FC702A45 /* MoodInterpreter.swift */; };
+		0C3E72251D8E7841F5E59E2D /* StudioButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0443842091DA794CA0B4F89 /* StudioButtonStyles.swift */; };
+		0E5584EA2F07E10CB36444F1 /* SurprisePromptProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9745990F5FA0FF632B16A140 /* SurprisePromptProvider.swift */; };
+		1563E806A6F09470FF87952B /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06B9395434CFDDB060E5F764 /* FlowLayout.swift */; };
+		1CCE1B7E6D65BEFA5E0051A9 /* PaletteStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3BF5B6D5D78B4CA0C573196 /* PaletteStudioView.swift */; };
+		24A6C5A891D7A87E265CB5EC /* MoodboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2394D62B7ED1E3293199F17 /* MoodboardApp.swift */; };
+		262E3AD0C1EB1D82B9301F9D /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90412AD2E3B9072BDB22CF95 /* AppDependencies.swift */; };
+		2D04102ADAF904B1422B01D6 /* CopyBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4260F79FAACE48511209C3B2 /* CopyBanner.swift */; };
+		311EED53EB428E0316A9F428 /* PasteboardColorCopying.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F97F46164032A7AD3850DE8 /* PasteboardColorCopying.swift */; };
+		312BD999E411C86A7319643C /* ExplanationComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3551D509A946731235897301 /* ExplanationComposer.swift */; };
+		31A076F573F48F2EC3332A01 /* ColorNamer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF8F7DE429174F5EA62B0DB7 /* ColorNamer.swift */; };
+		31A46175460B28BB758BF1F1 /* PaletteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8154E83F280F4CD3C9502E /* PaletteViewModel.swift */; };
+		35E8C0E54E0D4FBDB1C21C6A /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 385DED2ACC2CB6A8AB290C5A /* DesignTokens.swift */; };
+		3FB379551947D55CD2668330 /* MoodAdjustment.swift in Sources */ = {isa = PBXBuildFile; fileRef = E242C02D00909678DBF2D9B5 /* MoodAdjustment.swift */; };
+		3FB67285E64DE2FF9E8FACDC /* PaletteExplanationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED9EF481F1409505DF295317 /* PaletteExplanationView.swift */; };
+		46DD5B63BFD84F6F3E832B5E /* MoodLexicon.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F4F234D03540524BDAB613 /* MoodLexicon.swift */; };
+		4BC5CFC6F1A8F4C4558E35C3 /* MoodTraits.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68789FAAD503C79E76A0910B /* MoodTraits.swift */; };
+		56857853A48ABAD5EB7ED8E1 /* HarmonyBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32E07BCE28C0FF13919A37F8 /* HarmonyBuilder.swift */; };
+		5EFDB5856C73E9598D1DF52D /* PaletteControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2337B856C3DCE7147C61A59C /* PaletteControlsView.swift */; };
+		6C31378C55BABF16BBED7D2F /* SwatchSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD1A2066F4963EE189B439D6 /* SwatchSpec.swift */; };
+		735F7707005AE05D04F060A1 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833E042B6EDE36DFE31257CA /* Color+Hex.swift */; };
+		87B50858721F13E1C7B02782 /* StudioBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = C520D310A60DF6E2BEDFBF5C /* StudioBackground.swift */; };
+		9C250C009FECF2E588BF97C2 /* PaletteColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE77E10ACBC6EA08774D99C5 /* PaletteColor.swift */; };
+		A22EE9F5299130B27DCC8A8A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC1D0FF319AD9A694F0D0D15 /* Assets.xcassets */; };
+		AB76A5EF573E3FFAB58ADC19 /* MoodPromptField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8E84B42E8484380FB764F17 /* MoodPromptField.swift */; };
+		D66BD976F703F51A742101FD /* SwatchRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE4494A8436E0594DE4FE9A /* SwatchRole.swift */; };
+		E7A6111AFCC14BB73F04F4AC /* PaletteGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F02C9B4C00A8A7CEF764CBA7 /* PaletteGenerator.swift */; };
+		EC545AB9C2FCCDAE91FAE7FC /* ColorMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2829B9922E58966DDCCCEBCD /* ColorMath.swift */; };
+		EC963E75EB8D898AE99D165E /* ColorCopying.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B2C8CD1CE92304EC8D31B6 /* ColorCopying.swift */; };
+		EEAF5CD50256BB57E05DBCA0 /* SeedDeriver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F39DBF1EBD1E442EAFBD61 /* SeedDeriver.swift */; };
+		F0A5ED490DFC56F802537E78 /* SwatchCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A5ACB5DCE022B4CFCF5BCB0 /* SwatchCard.swift */; };
+		F8AEB16C13E178147A77C5BB /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD60DCA5F6BB3C969B342001 /* Palette.swift */; };
+		FB75C84406712DEBD955FFAB /* PaletteRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E1485047FCEB6B115E7CAB /* PaletteRequest.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4C3F90AA30C920E30061052F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29C7B681C8D62CBAC94D51C0;
+			remoteInfo = Moodboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04F39DBF1EBD1E442EAFBD61 /* SeedDeriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedDeriver.swift; sourceTree = "<group>"; };
+		06B9395434CFDDB060E5F764 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		1FE4494A8436E0594DE4FE9A /* SwatchRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwatchRole.swift; sourceTree = "<group>"; };
+		2337B856C3DCE7147C61A59C /* PaletteControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteControlsView.swift; sourceTree = "<group>"; };
+		2829B9922E58966DDCCCEBCD /* ColorMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorMath.swift; sourceTree = "<group>"; };
+		32E07BCE28C0FF13919A37F8 /* HarmonyBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HarmonyBuilder.swift; sourceTree = "<group>"; };
+		3551D509A946731235897301 /* ExplanationComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplanationComposer.swift; sourceTree = "<group>"; };
+		385DED2ACC2CB6A8AB290C5A /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		4260F79FAACE48511209C3B2 /* CopyBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CopyBanner.swift; sourceTree = "<group>"; };
+		4C3F90A630C920E30061052F /* MoodboardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoodboardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F97F46164032A7AD3850DE8 /* PasteboardColorCopying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteboardColorCopying.swift; sourceTree = "<group>"; };
+		68789FAAD503C79E76A0910B /* MoodTraits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodTraits.swift; sourceTree = "<group>"; };
+		68E1485047FCEB6B115E7CAB /* PaletteRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteRequest.swift; sourceTree = "<group>"; };
+		6A5ACB5DCE022B4CFCF5BCB0 /* SwatchCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwatchCard.swift; sourceTree = "<group>"; };
+		78B382C38296D318FC702A45 /* MoodInterpreter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodInterpreter.swift; sourceTree = "<group>"; };
+		833E042B6EDE36DFE31257CA /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		90412AD2E3B9072BDB22CF95 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		9745990F5FA0FF632B16A140 /* SurprisePromptProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurprisePromptProvider.swift; sourceTree = "<group>"; };
+		A3BF5B6D5D78B4CA0C573196 /* PaletteStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteStudioView.swift; sourceTree = "<group>"; };
+		A7B2C8CD1CE92304EC8D31B6 /* ColorCopying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorCopying.swift; sourceTree = "<group>"; };
+		AA4ACA445B3FBAF47CDE31AC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		AE77E10ACBC6EA08774D99C5 /* PaletteColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteColor.swift; sourceTree = "<group>"; };
+		B6CDB6E5D160E013280D3C68 /* Moodboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moodboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8E84B42E8484380FB764F17 /* MoodPromptField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodPromptField.swift; sourceTree = "<group>"; };
+		BC1D0FF319AD9A694F0D0D15 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BCFA14070C8F570C520EF850 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		BD60DCA5F6BB3C969B342001 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		C1F4F234D03540524BDAB613 /* MoodLexicon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodLexicon.swift; sourceTree = "<group>"; };
+		C520D310A60DF6E2BEDFBF5C /* StudioBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioBackground.swift; sourceTree = "<group>"; };
+		D2394D62B7ED1E3293199F17 /* MoodboardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodboardApp.swift; sourceTree = "<group>"; };
+		DD1A2066F4963EE189B439D6 /* SwatchSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwatchSpec.swift; sourceTree = "<group>"; };
+		E0443842091DA794CA0B4F89 /* StudioButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioButtonStyles.swift; sourceTree = "<group>"; };
+		E242C02D00909678DBF2D9B5 /* MoodAdjustment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodAdjustment.swift; sourceTree = "<group>"; };
+		EA8154E83F280F4CD3C9502E /* PaletteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteViewModel.swift; sourceTree = "<group>"; };
+		ED9EF481F1409505DF295317 /* PaletteExplanationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteExplanationView.swift; sourceTree = "<group>"; };
+		EF8F7DE429174F5EA62B0DB7 /* ColorNamer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorNamer.swift; sourceTree = "<group>"; };
+		F02C9B4C00A8A7CEF764CBA7 /* PaletteGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteGenerator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4C3F90A730C920E30061052F /* MoodboardTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = MoodboardTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2D3446C63F9EEB9172CAE05B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C3F90A330C920E30061052F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C45FD35CB0F9C5F764F070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6CDB6E5D160E013280D3C68 /* Moodboard.app */,
+				4C3F90A630C920E30061052F /* MoodboardTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0BEAE2BE9617C0C3038D112E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A15952F46E43C98DB8957BFF /* Palette */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		214DE31CDBDB63889020685F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4260F79FAACE48511209C3B2 /* CopyBanner.swift */,
+				06B9395434CFDDB060E5F764 /* FlowLayout.swift */,
+				B8E84B42E8484380FB764F17 /* MoodPromptField.swift */,
+				2337B856C3DCE7147C61A59C /* PaletteControlsView.swift */,
+				ED9EF481F1409505DF295317 /* PaletteExplanationView.swift */,
+				A3BF5B6D5D78B4CA0C573196 /* PaletteStudioView.swift */,
+				C520D310A60DF6E2BEDFBF5C /* StudioBackground.swift */,
+				6A5ACB5DCE022B4CFCF5BCB0 /* SwatchCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		473F2E02D49CE5F3B7B93A3E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				833E042B6EDE36DFE31257CA /* Color+Hex.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		4D9E9E409D74EDF8509A2B14 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EA8154E83F280F4CD3C9502E /* PaletteViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		74F26CD74C94BB23B40946FB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BC1D0FF319AD9A694F0D0D15 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		86327F1BD3CC1013E41F49C3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E242C02D00909678DBF2D9B5 /* MoodAdjustment.swift */,
+				68789FAAD503C79E76A0910B /* MoodTraits.swift */,
+				BD60DCA5F6BB3C969B342001 /* Palette.swift */,
+				AE77E10ACBC6EA08774D99C5 /* PaletteColor.swift */,
+				68E1485047FCEB6B115E7CAB /* PaletteRequest.swift */,
+				1FE4494A8436E0594DE4FE9A /* SwatchRole.swift */,
+				DD1A2066F4963EE189B439D6 /* SwatchSpec.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A0A5507FD26323D94785E225 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				385DED2ACC2CB6A8AB290C5A /* DesignTokens.swift */,
+				E0443842091DA794CA0B4F89 /* StudioButtonStyles.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		A15952F46E43C98DB8957BFF /* Palette */ = {
+			isa = PBXGroup;
+			children = (
+				86327F1BD3CC1013E41F49C3 /* Models */,
+				DE1AC10D5B8A42AC355432B6 /* Services */,
+				4D9E9E409D74EDF8509A2B14 /* ViewModels */,
+				214DE31CDBDB63889020685F /* Views */,
+			);
+			path = Palette;
+			sourceTree = "<group>";
+		};
+		A92C54CDD34F93AD528C20E1 = {
+			isa = PBXGroup;
+			children = (
+				AFE35BB5018F3211BC5DFC05 /* Moodboard */,
+				BCFA14070C8F570C520EF850 /* Package.swift */,
+				AA4ACA445B3FBAF47CDE31AC /* README.md */,
+				4C3F90A730C920E30061052F /* MoodboardTests */,
+				00C45FD35CB0F9C5F764F070 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AFE35BB5018F3211BC5DFC05 /* Moodboard */ = {
+			isa = PBXGroup;
+			children = (
+				B4207E46F08AA63F1D320185 /* App */,
+				0BEAE2BE9617C0C3038D112E /* Features */,
+				74F26CD74C94BB23B40946FB /* Resources */,
+				EC1C11043CD110619345B60D /* Shared */,
+			);
+			path = Moodboard;
+			sourceTree = "<group>";
+		};
+		B4207E46F08AA63F1D320185 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				90412AD2E3B9072BDB22CF95 /* AppDependencies.swift */,
+				D2394D62B7ED1E3293199F17 /* MoodboardApp.swift */,
+				5F97F46164032A7AD3850DE8 /* PasteboardColorCopying.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DE1AC10D5B8A42AC355432B6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A7B2C8CD1CE92304EC8D31B6 /* ColorCopying.swift */,
+				EF8F7DE429174F5EA62B0DB7 /* ColorNamer.swift */,
+				3551D509A946731235897301 /* ExplanationComposer.swift */,
+				32E07BCE28C0FF13919A37F8 /* HarmonyBuilder.swift */,
+				78B382C38296D318FC702A45 /* MoodInterpreter.swift */,
+				C1F4F234D03540524BDAB613 /* MoodLexicon.swift */,
+				F02C9B4C00A8A7CEF764CBA7 /* PaletteGenerator.swift */,
+				04F39DBF1EBD1E442EAFBD61 /* SeedDeriver.swift */,
+				9745990F5FA0FF632B16A140 /* SurprisePromptProvider.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EC1C11043CD110619345B60D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A0A5507FD26323D94785E225 /* Design */,
+				473F2E02D49CE5F3B7B93A3E /* Extensions */,
+				2829B9922E58966DDCCCEBCD /* ColorMath.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		29C7B681C8D62CBAC94D51C0 /* Moodboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6999223B144664B5601B7EE0 /* Build configuration list for PBXNativeTarget "Moodboard" */;
+			buildPhases = (
+				507A349611DBB42F9CF9069B /* Sources */,
+				2D3446C63F9EEB9172CAE05B /* Frameworks */,
+				4C29BBC16528FEA9E858725B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Moodboard;
+			productName = Moodboard;
+			productReference = B6CDB6E5D160E013280D3C68 /* Moodboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4C3F90A530C920E30061052F /* MoodboardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C3F90AC30C920E30061052F /* Build configuration list for PBXNativeTarget "MoodboardTests" */;
+			buildPhases = (
+				4C3F90A230C920E30061052F /* Sources */,
+				4C3F90A330C920E30061052F /* Frameworks */,
+				4C3F90A430C920E30061052F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C3F90AB30C920E30061052F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4C3F90A730C920E30061052F /* MoodboardTests */,
+			);
+			name = MoodboardTests;
+			packageProductDependencies = (
+			);
+			productName = MoodboardTests;
+			productReference = 4C3F90A630C920E30061052F /* MoodboardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				LastUpgradeVersion = 1500;
+				TargetAttributes = {
+					29C7B681C8D62CBAC94D51C0 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					4C3F90A530C920E30061052F = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 29C7B681C8D62CBAC94D51C0;
+					};
+				};
+			};
+			buildConfigurationList = FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for PBXProject "Moodboard" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A92C54CDD34F93AD528C20E1;
+			productRefGroup = 00C45FD35CB0F9C5F764F070 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29C7B681C8D62CBAC94D51C0 /* Moodboard */,
+				4C3F90A530C920E30061052F /* MoodboardTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C29BBC16528FEA9E858725B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A22EE9F5299130B27DCC8A8A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C3F90A430C920E30061052F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4C3F90A230C920E30061052F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		507A349611DBB42F9CF9069B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				262E3AD0C1EB1D82B9301F9D /* AppDependencies.swift in Sources */,
+				24A6C5A891D7A87E265CB5EC /* MoodboardApp.swift in Sources */,
+				311EED53EB428E0316A9F428 /* PasteboardColorCopying.swift in Sources */,
+				3FB379551947D55CD2668330 /* MoodAdjustment.swift in Sources */,
+				4BC5CFC6F1A8F4C4558E35C3 /* MoodTraits.swift in Sources */,
+				F8AEB16C13E178147A77C5BB /* Palette.swift in Sources */,
+				9C250C009FECF2E588BF97C2 /* PaletteColor.swift in Sources */,
+				FB75C84406712DEBD955FFAB /* PaletteRequest.swift in Sources */,
+				D66BD976F703F51A742101FD /* SwatchRole.swift in Sources */,
+				6C31378C55BABF16BBED7D2F /* SwatchSpec.swift in Sources */,
+				EC963E75EB8D898AE99D165E /* ColorCopying.swift in Sources */,
+				31A076F573F48F2EC3332A01 /* ColorNamer.swift in Sources */,
+				312BD999E411C86A7319643C /* ExplanationComposer.swift in Sources */,
+				56857853A48ABAD5EB7ED8E1 /* HarmonyBuilder.swift in Sources */,
+				08399DD22E8E6EFF5F203100 /* MoodInterpreter.swift in Sources */,
+				46DD5B63BFD84F6F3E832B5E /* MoodLexicon.swift in Sources */,
+				E7A6111AFCC14BB73F04F4AC /* PaletteGenerator.swift in Sources */,
+				EEAF5CD50256BB57E05DBCA0 /* SeedDeriver.swift in Sources */,
+				0E5584EA2F07E10CB36444F1 /* SurprisePromptProvider.swift in Sources */,
+				31A46175460B28BB758BF1F1 /* PaletteViewModel.swift in Sources */,
+				2D04102ADAF904B1422B01D6 /* CopyBanner.swift in Sources */,
+				1563E806A6F09470FF87952B /* FlowLayout.swift in Sources */,
+				AB76A5EF573E3FFAB58ADC19 /* MoodPromptField.swift in Sources */,
+				5EFDB5856C73E9598D1DF52D /* PaletteControlsView.swift in Sources */,
+				3FB67285E64DE2FF9E8FACDC /* PaletteExplanationView.swift in Sources */,
+				1CCE1B7E6D65BEFA5E0051A9 /* PaletteStudioView.swift in Sources */,
+				87B50858721F13E1C7B02782 /* StudioBackground.swift in Sources */,
+				F0A5ED490DFC56F802537E78 /* SwatchCard.swift in Sources */,
+				EC545AB9C2FCCDAE91FAE7FC /* ColorMath.swift in Sources */,
+				35E8C0E54E0D4FBDB1C21C6A /* DesignTokens.swift in Sources */,
+				0C3E72251D8E7841F5E59E2D /* StudioButtonStyles.swift in Sources */,
+				735F7707005AE05D04F060A1 /* Color+Hex.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C3F90AB30C920E30061052F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29C7B681C8D62CBAC94D51C0 /* Moodboard */;
+			targetProxy = 4C3F90AA30C920E30061052F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4848DE5FB3FF960B8E5B63DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Moodboard;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.moodboard.ios;
+				PRODUCT_NAME = Moodboard;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4C3F90AD30C920E30061052F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.moodboard.ios.MoodboardTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Moodboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Moodboard";
+			};
+			name = Debug;
+		};
+		4C3F90AE30C920E30061052F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = app.moodboard.ios.MoodboardTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Moodboard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Moodboard";
+			};
+			name = Release;
+		};
+		A393E557BBA174C592175785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Moodboard;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.moodboard.ios;
+				PRODUCT_NAME = Moodboard;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ACCCD85F61979F8ECCA377BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C761B7D49C3C32C5F60E8010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4C3F90AC30C920E30061052F /* Build configuration list for PBXNativeTarget "MoodboardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C3F90AD30C920E30061052F /* Debug */,
+				4C3F90AE30C920E30061052F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6999223B144664B5601B7EE0 /* Build configuration list for PBXNativeTarget "Moodboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A393E557BBA174C592175785 /* Debug */,
+				4848DE5FB3FF960B8E5B63DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCBE72429C0B1B8B87DC8CC9 /* Build configuration list for PBXProject "Moodboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C761B7D49C3C32C5F60E8010 /* Debug */,
+				ACCCD85F61979F8ECCA377BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
